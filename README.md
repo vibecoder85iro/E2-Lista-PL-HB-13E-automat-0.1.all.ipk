@@ -83,9 +83,9 @@ Domyślny harmonogram:
 
 Oznacza to automatyczną aktualizację:
 
-- 1. dnia miesiąca o godzinie 12:00.
-- 10. dnia miesiąca o godzinie 12:00.
-- 20. dnia miesiąca o godzinie 12:00.
+- pierwszego dnia miesiąca o godzinie 12:00.
+- dziesiątego dnia miesiąca o godzinie 12:00.
+- dwudziestego dnia miesiąca o godzinie 12:00.
 
 Nie ma potrzeby ręcznego uruchamiania aktualizacji, jeśli harmonogram jest aktywny.
 
