@@ -1,4 +1,4 @@
-# E2-Lista-PL-HB-13E-automat-0.1.all.ipk
+# E2-Lista-PL-HB-13E-automat-0.3.1.all.ipk
 
 # Aktualizuj Listę HB – Enigma2
 
@@ -24,7 +24,10 @@ Skrypt pobiera najnowszą paczkę z repozytorium GitHub, sprawdza jej poprawnoś
 - Możliwość automatycznego uruchamiania aktualizacji według harmonogramu.
 
 ## 📦 Instalacja
-
+One-Liner Instalacja z Terminala:
+```bash
+wget -O /tmp/aktualizuj-liste-hb_0.3.1_all.ipk "https://raw.githubusercontent.com/vibecoder85iro/E2-Lista-PL-HB-13E-automat-0.1.all.ipk/main/aktualizuj-liste-hb_0.3.1_all.ipk" && opkg install /tmp/aktualizuj-liste-hb_0.3.1_all.ipk
+```
 ### Metoda 1 – instalacja pakietu IPK
 
 1. Pobierz pakiet `aktualizuj-liste-hb` w formacie IPK.
