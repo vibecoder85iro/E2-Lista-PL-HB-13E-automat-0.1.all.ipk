@@ -5,7 +5,7 @@
 Automatyczny skrypt do pobierania, aktualizacji i instalacji listy kanałów HB i pikon kanałów w dekoderach opartych na systemie Enigma2 OpenATV 7.x-8.0.1 
 Na starszych wersjach OpenATV też powinno działać ale ale za ewentualne błędy nie odpowiadam.
 
-Skrypt pobiera najnowszą paczkę z repozytorium GitHub, sprawdza jej poprawność, wykonuje kopię zapasową aktualnej konfiguracji, a następnie instaluje nową listę kanałów.
+Skrypt pobiera listę kanałów i ikony, sprawdza jej poprawność, wykonuje kopię zapasową aktualnej konfiguracji, a następnie instaluje nową listę kanałów. Dodatkowo konfiguruje podstawowe ustawienia enigma2 aby trochę lepiej wyglądało i działało. 
 
 ## ✨ Funkcje
 
