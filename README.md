@@ -40,7 +40,7 @@ opkg install /ścieżka/do/pliku.ipk
 Przykład, jeśli plik znajduje się na dysku HDD:
 
 ```bash
-opkg install /mnt/hdd/aktualizuj-liste-hb.ipk
+opkg install /tmp/aktualizuj-liste-hb.ipk
 ```
 
 Pakiet instaluje skrypt w odpowiedniej lokalizacji i automatycznie uruchamia pierwszą aktualizację po instalacji.
@@ -96,7 +96,7 @@ Przed instalacją nowej listy skrypt wykonuje kopię zapasową aktualnych plikó
 Lokalizacja kopii:
 
 ```bash
-/etc/enigma2/Bzyk83Backup/
+/etc/enigma2/Backup/
 ```
 
 Każda aktualizacja tworzy osobny katalog z datą i godziną wykonania.
