@@ -2,7 +2,8 @@
 
 # Aktualizuj Listę HB – Enigma2
 
-Automatyczny skrypt do pobierania, aktualizacji i instalacji listy kanałów HB i pikon kanałów w dekoderach opartych na systemie Enigma2 OpenATV 7.x-8.0.1
+Automatyczny skrypt do pobierania, aktualizacji i instalacji listy kanałów HB i pikon kanałów w dekoderach opartych na systemie Enigma2 OpenATV 7.x-8.0.1 
+Na starszych wersjach OpenATV też powinno działać ale ale za ewentualne błędy nie odpowiadam.
 
 Skrypt pobiera najnowszą paczkę z repozytorium GitHub, sprawdza jej poprawność, wykonuje kopię zapasową aktualnej konfiguracji, a następnie instaluje nową listę kanałów.
 
@@ -166,10 +167,12 @@ Skrypt automatycznie sprawdza te zależności i instaluje w razie potrzeby.
 
 ## 🧑‍💻 Informacje o projekcie
 
-**Nazwa:** Aktualizuj Listę HB  
+**Nazwa:** Aktualizuj Listę HotBird 13.E
 **Wersja:** 0.3.1 Beta  
-**Platforma:** Enigma2  OpenATV
+**Platforma:** Enigma2  OpenATV 7.x-8.x
 
-Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautomatyzowania całego procesu konfiguracji i wgrywania picon.
+Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautomatyzowania całego procesu konfiguracji i wgrywania picon (standardowych ikon) kanałów.
 
 Wszelkie uwagi, propozycje zmian i zgłoszenia błędów są mile widziane.
+
+*uruchamiasz ten skrypt na własne ryzyko. ogólnie nic nie powinno się zepsuć ale zawsze istnieje takie ryzyko. To jest kod open source. Każdy może przeczytać i nie zgodzić się z kodem i nie instalować. 
