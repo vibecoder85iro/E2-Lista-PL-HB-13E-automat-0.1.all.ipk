@@ -107,7 +107,7 @@ Każda aktualizacja tworzy osobny katalog z datą i godziną wykonania.
 Przykład:
 
 ```text
-/etc/enigma2/Bzyk83Backup/
+/etc/enigma2/Backup/
 └── backup_20261212_054238_5003/
 ```
 
@@ -136,7 +136,7 @@ tail -f /var/log/aktualizuj_liste_hb.log
 ## ⚙️ Wymagania
 
 Dekoder powinien posiadać:
-
+Skrypt automatycznie sprawdza te zależności i instaluje w razie potrzeby.
 - System Enigma2.
 - Dostęp do Internetu.
 - Narzędzie `wget`.
@@ -167,9 +167,9 @@ Dekoder powinien posiadać:
 ## 🧑‍💻 Informacje o projekcie
 
 **Nazwa:** Aktualizuj Listę HB  
-**Wersja:** 0.1 Beta  
-**Platforma:** Enigma2  
+**Wersja:** 0.3.1 Beta  
+**Platforma:** Enigma2  OpenATV
 
-Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautomatyzowania całego procesu instalacji.
+Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautomatyzowania całego procesu konfiguracji i wgrywania picon.
 
 Wszelkie uwagi, propozycje zmian i zgłoszenia błędów są mile widziane.
