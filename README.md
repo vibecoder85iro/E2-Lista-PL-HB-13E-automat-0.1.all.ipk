@@ -23,14 +23,6 @@ Skrypt pobiera najnowszą paczkę z repozytorium GitHub, sprawdza jej poprawnoś
 - Automatyczne przywracanie poprzedniej konfiguracji w przypadku błędu (mechanizm awaryjny).
 - Możliwość automatycznego uruchamiania aktualizacji według harmonogramu.
 
-## 📥 Źródło listy kanałów
-
-Skrypt pobiera archiwum bezpośrednio z:
-
-https://raw.githubusercontent.com/bzyk83/listy/main/hb.zip
-
-Nie trzeba ręcznie pobierać ani rozpakowywać listy kanałów.
-
 ## 📦 Instalacja
 
 ### Metoda 1 – instalacja pakietu IPK
