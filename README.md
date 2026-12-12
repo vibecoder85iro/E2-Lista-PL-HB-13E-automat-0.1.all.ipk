@@ -29,7 +29,7 @@ One-Liner Instalacja z Terminala:
 ```bash
 wget -O /tmp/aktualizuj-liste-hb_0.3.1_all.ipk "https://raw.githubusercontent.com/vibecoder85iro/E2-Lista-PL-HB-13E-automat-0.1.all.ipk/main/aktualizuj-liste-hb_0.3.1_all.ipk" && opkg install /tmp/aktualizuj-liste-hb_0.3.1_all.ipk
 ```
-### Metoda 1 – instalacja pakietu IPK
+### Metoda 2 – instalacja pakietu IPK
 
 1. Pobierz pakiet `aktualizuj-liste-hb` w formacie IPK.
 2. Prześlij plik na dekoder.
@@ -48,20 +48,6 @@ opkg install /tmp/aktualizuj-liste-hb.ipk
 ```
 
 Pakiet instaluje skrypt w odpowiedniej lokalizacji i automatycznie uruchamia pierwszą aktualizację po instalacji.
-
-### Metoda 2 – ręczna instalacja skryptu
-
-Skopiuj plik `aktualizuj_liste_hb.sh` do katalogu:
-
-```bash
-/usr/script/
-```
-
-Nadaj mu uprawnienia do wykonywania:
-
-```bash
-chmod +x /usr/script/aktualizuj_liste_hb.sh
-```
 
 ## ▶️ Uruchamianie skryptu
 
@@ -175,4 +161,4 @@ Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautom
 
 Wszelkie uwagi, propozycje zmian i zgłoszenia błędów są mile widziane.
 
-*uruchamiasz ten skrypt na własne ryzyko. ogólnie nic nie powinno się zepsuć ale zawsze istnieje takie ryzyko. To jest kod open source. Każdy może przeczytać i nie zgodzić się z kodem i nie instalować. 
+*uruchamiasz ten skrypt na własną odpowiedzialność. ogólnie nic nie powinno się zepsuć ale zawsze istnieje takie ryzyko. To jest kod open source. Każdy może przeczytać i nie zgodzić się z kodem i nie instalować. 
