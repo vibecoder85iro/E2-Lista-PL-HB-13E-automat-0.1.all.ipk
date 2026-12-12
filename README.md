@@ -1,1 +1,180 @@
 # E2-Lista-PL-HB-13E-automat-0.1.all.ipk
+
+# Aktualizuj Listę HB – Enigma2
+
+Automatyczny skrypt do pobierania, aktualizacji i instalacji listy kanałów HB w dekoderach opartych na systemie Enigma2.
+
+Skrypt pobiera najnowszą paczkę z repozytorium GitHub, sprawdza jej poprawność, wykonuje kopię zapasową aktualnej konfiguracji, a następnie instaluje nową listę kanałów.
+
+## ✨ Funkcje
+
+- Automatyczne pobieranie najnowszej listy HB.
+- Instalacja listy kanałów bez konieczności ręcznego rozpakowywania archiwum.
+- Sprawdzanie poprawności pobranego archiwum przed instalacją.
+- Weryfikacja wymaganych plików, w tym `lamedb`, `bouquets.tv` oraz `userbouquet.polskie.tv`.
+- Automatyczna kopia zapasowa aktualnej konfiguracji Enigma2.
+- Usuwanie starych bukietów przed instalacją nowej listy.
+- Pomijanie pliku `settings` podczas instalacji archiwum.
+- Ustawianie odpowiednich opcji Enigma2, w tym domyślnego bukietu kanałów.
+- Zachowanie aktualnie wybranego kanału (`config.tv.lastservice`).
+- Usuwanie nieaktualnego pliku `lamedb5`.
+- Blokada równoczesnego uruchomienia kilku instancji skryptu.
+- Logowanie przebiegu aktualizacji.
+- Automatyczne przywracanie poprzedniej konfiguracji w przypadku błędu (mechanizm awaryjny).
+- Możliwość automatycznego uruchamiania aktualizacji według harmonogramu.
+
+## 📥 Źródło listy kanałów
+
+Skrypt pobiera archiwum bezpośrednio z:
+
+https://raw.githubusercontent.com/bzyk83/listy/main/hb.zip
+
+Nie trzeba ręcznie pobierać ani rozpakowywać listy kanałów.
+
+## 📦 Instalacja
+
+### Metoda 1 – instalacja pakietu IPK
+
+1. Pobierz pakiet `aktualizuj-liste-hb` w formacie IPK.
+2. Prześlij plik na dekoder.
+3. Zainstaluj z wtyczki Menedzer Plików lub:
+4. Zaloguj się do dekodera przez SSH lub terminal.
+5. Wykonaj polecenie:
+
+```bash
+opkg install /ścieżka/do/pliku.ipk
+```
+
+Przykład, jeśli plik znajduje się na dysku HDD:
+
+```bash
+opkg install /mnt/hdd/aktualizuj-liste-hb.ipk
+```
+
+Pakiet instaluje skrypt w odpowiedniej lokalizacji i automatycznie uruchamia pierwszą aktualizację po instalacji.
+
+### Metoda 2 – ręczna instalacja skryptu
+
+Skopiuj plik `aktualizuj_liste_hb.sh` do katalogu:
+
+```bash
+/usr/script/
+```
+
+Nadaj mu uprawnienia do wykonywania:
+
+```bash
+chmod +x /usr/script/aktualizuj_liste_hb.sh
+```
+
+## ▶️ Uruchamianie skryptu
+
+Aktualizację można uruchomić ręcznie z poziomu terminala:
+
+```bash
+/usr/script/aktualizuj_liste_hb.sh
+```
+
+Skrypt sam pobierze archiwum, sprawdzi jego poprawność, wykona kopię zapasową i rozpocznie instalację listy.
+
+Po zakończeniu aktualizacji Enigma2 zostanie ponownie uruchomiona, aby załadować nową listę kanałów.
+
+## 🔄 Automatyczne aktualizacje
+
+Skrypt może być uruchamiany automatycznie przez system CRON.
+
+Domyślny harmonogram:
+
+```cron
+0 12 1,10,20 * * /usr/script/aktualizuj_liste_hb.sh # HB_AUTO_UPDATE
+```
+
+Oznacza to automatyczną aktualizację:
+
+- 1. dnia miesiąca o godzinie 12:00.
+- 10. dnia miesiąca o godzinie 12:00.
+- 20. dnia miesiąca o godzinie 12:00.
+
+Nie ma potrzeby ręcznego uruchamiania aktualizacji, jeśli harmonogram jest aktywny.
+
+## 💾 Kopie zapasowe
+
+Przed instalacją nowej listy skrypt wykonuje kopię zapasową aktualnych plików Enigma2.
+
+Lokalizacja kopii:
+
+```bash
+/etc/enigma2/Bzyk83Backup/
+```
+
+Każda aktualizacja tworzy osobny katalog z datą i godziną wykonania.
+
+Przykład:
+
+```text
+/etc/enigma2/Bzyk83Backup/
+└── backup_20261212_054238_5003/
+```
+
+Dzięki temu można zachować poprzednią konfigurację przed instalacją nowej listy.
+
+## 📝 Logi
+
+Skrypt zapisuje przebieg aktualizacji w pliku:
+
+```bash
+/var/log/aktualizuj_liste_hb.log
+```
+
+Aby wyświetlić cały log:
+
+```bash
+cat /var/log/aktualizuj_liste_hb.log
+```
+
+Aby obserwować przebieg aktualizacji na bieżąco:
+
+```bash
+tail -f /var/log/aktualizuj_liste_hb.log
+```
+
+## ⚙️ Wymagania
+
+Dekoder powinien posiadać:
+
+- System Enigma2.
+- Dostęp do Internetu.
+- Narzędzie `wget`.
+- Narzędzie `unzip`.
+- Możliwość wykonywania skryptów powłoki.
+- Dostęp do katalogu `/etc/enigma2`.
+
+## 📂 Lokalizacje plików
+
+| Element | Lokalizacja |
+|---|---|
+| Skrypt aktualizujący | `/usr/script/aktualizuj_liste_hb.sh` |
+| Kopie zapasowe | `/etc/enigma2/Backup/` |
+| Log aktualizacji | `/var/log/aktualizuj_liste_hb.log` |
+| Znacznik ostatniej aktualizacji | `/etc/enigma2/.aktualizuj_liste_last_update` |
+| Blokada uruchomienia | `/tmp/aktualizuj_liste_hb.lock` |
+
+## ❗ Ważne informacje
+
+- Przed instalacją nowej listy wykonywana jest kopia zapasowa istniejących plików.
+- Plik `/etc/enigma2/settings` nie jest zastępowany zawartością archiwum.
+- Skrypt ustawia wymagane opcje Enigma2, w tym domyślny bukiet kanałów.
+- Aktualnie wybrany kanał (`lastservice`) pozostaje bez zmian.
+- Przed instalacją sprawdzana jest poprawność pobranego archiwum.
+- W przypadku wykrycia błędu instalacja nie powinna być kontynuowana.
+- Przywracanie poprzedniej konfiguracji jest mechanizmem awaryjnym i nie zastępuje niezależnej kopii zapasowej dekodera.
+
+## 🧑‍💻 Informacje o projekcie
+
+**Nazwa:** Aktualizuj Listę HB  
+**Wersja:** 0.1 Beta  
+**Platforma:** Enigma2  
+
+Projekt powstał w celu uproszczenia aktualizacji listy kanałów HB oraz zautomatyzowania całego procesu instalacji.
+
+Wszelkie uwagi, propozycje zmian i zgłoszenia błędów są mile widziane.
