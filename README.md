@@ -32,10 +32,14 @@ wget -O /tmp/aktualizuj-liste-hb_0.3.1_all.ipk "https://raw.githubusercontent.co
 ### Metoda 2 – instalacja pakietu IPK
 
 1. Pobierz pakiet `aktualizuj-liste-hb` w formacie IPK.
-2. Prześlij plik na dekoder.
-3. Zainstaluj z wtyczki Menedzer Plików lub:
-4. Zaloguj się do dekodera przez SSH lub terminal.
-5. Wykonaj polecenie:
+2.
+```bash
+https://github.com/vibecoder85iro/E2-Lista-PL-HB-13E-automat-0.1.all.ipk/blob/main/aktualizuj-liste-hb_0.3.1_all.ipk
+```
+3. Prześlij plik na dekoder.
+4. Zainstaluj z wtyczki Menedzer Plików lub:
+5. Zaloguj się do dekodera przez SSH lub terminal
+6. Wykonaj polecenie:
 
 ```bash
 opkg install /ścieżka/do/pliku.ipk
